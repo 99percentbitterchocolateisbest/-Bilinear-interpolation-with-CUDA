@@ -14,8 +14,9 @@ NVCC_FLAGS  := -O2 -std=c++17
 
 # Target CUDA compute capabilities (adjust for your enviroment):
 #   https://developer.nvidia.com/cuda/gpus
-ARCH_FLAGS  :=\ -gencode arch=compute_86,code=sm_86 \
-				-gencode arch=compute_86,code=compute_86
+ARCH_FLAGS := \
+			-gencode arch=compute_86,code=sm_86 \
+			-gencode arch=compute_86,code=compute_86
 
 # ── Paths ─────────────────────────────────────────────────────────────────
 SRC         := image_scaler.cu
